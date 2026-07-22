@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Gallery of ABC Fitness Studio classes and fitness products." name="description"/>
+<title>Gallery | ABC Fitness Studio</title>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body class="gallery-page">
+<header>
+<a aria-label="ABC Fitness Studio homepage" href="index.html">
+<img alt="ABC Fitness Studio logo featuring a barbell" src="images/abc-fitness-logo.png" width="260"/>
+</a>
+<h1>ABC Fitness Studio</h1>
+<nav aria-label="Primary navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a aria-current="page" href="gallery.html">Gallery</a></li>
+<li><a href="about.html">About Us / Contact</a></li>
+<li><a href="success-stories.html">Success Stories</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<section aria-labelledby="gallery-title">
+<h2 id="gallery-title">Classes and Fitness Products</h2>
+<p>Choose a class or product below. Items are stored in the shopping cart for the current browser session.</p>
+<button id="view-cart-button" type="button">View Shopping Cart</button>
+<table>
+<caption>ABC Fitness Studio gallery of available classes and products</caption>
+<tbody>
+<tr>
+<td>
+<article>
+<h3>Individual Yoga Session</h3>
+<img alt="Individual Yoga Session" src="images/Client2_IndividualYoga.png" width="260"/>
+<p>Personalized yoga instruction designed around individual goals and experience level.</p>
+<p><strong>Price: $45</strong></p>
+<button class="add-to-cart-button" data-item-name="Individual Yoga Session" data-item-price="45" type="button">Add to Cart</button>
+</article>
+</td>
+<td>
+<article>
+<h3>Group Yoga Session</h3>
+<img alt="Group Yoga Session" src="images/Client2_GroupYoga.png" width="260"/>
+<p>A welcoming group class focused on flexibility, balance, and breathing.</p>
+<p><strong>Price: $20</strong></p>
+<button class="add-to-cart-button" data-item-name="Group Yoga Session" data-item-price="20" type="button">Add to Cart</button>
+</article>
+</td>
+<td>
+<article>
+<h3>Individual Pilates Session</h3>
+<img alt="Individual Pilates Session" src="images/Client2_IndividualPilates.png" width="260"/>
+<p>One-on-one Pilates coaching for core strength and controlled movement.</p>
+<p><strong>Price: $50</strong></p>
+<button class="add-to-cart-button" data-item-name="Individual Pilates Session" data-item-price="50" type="button">Add to Cart</button>
+</article>
+</td>
+</tr>
+<tr>
+<td>
+<article>
+<h3>Group Pilates Session</h3>
+<img alt="Group Pilates Session" src="images/Client2_GroupPilates.png" width="260"/>
+<p>Instructor-led Pilates training in a supportive small-group setting.</p>
+<p><strong>Price: $22</strong></p>
+<button class="add-to-cart-button" data-item-name="Group Pilates Session" data-item-price="22" type="button">Add to Cart</button>
+</article>
+</td>
+<td>
+<article>
+<h3>Individual Kickboxing Session</h3>
+<img alt="Individual Kickboxing Session" src="images/Client2_IndividualKickboxing.png" width="260"/>
+<p>Personal kickboxing coaching for technique, conditioning, and confidence.</p>
+<p><strong>Price: $55</strong></p>
+<button class="add-to-cart-button" data-item-name="Individual Kickboxing Session" data-item-price="55" type="button">Add to Cart</button>
+</article>
+</td>
+<td>
+<article>
+<h3>Group Kickboxing Session</h3>
+<img alt="Group Kickboxing Session" src="images/Client2_GroupKickboxing.png" width="260"/>
+<p>A high-energy class that develops endurance, coordination, and strength.</p>
+<p><strong>Price: $25</strong></p>
+<button class="add-to-cart-button" data-item-name="Group Kickboxing Session" data-item-price="25" type="button">Add to Cart</button>
+</article>
+</td>
+</tr>
+<tr>
+<td>
+<article>
+<h3>Yoga Mat</h3>
+<img alt="Yoga Mat" src="images/Client2_YogaMat.png" width="260"/>
+<p>A comfortable exercise mat suitable for yoga, Pilates, and stretching.</p>
+<p><strong>Price: $28</strong></p>
+<button class="add-to-cart-button" data-item-name="Yoga Mat" data-item-price="28" type="button">Add to Cart</button>
+</article>
+</td>
+<td>
+<article>
+<h3>Water Bottle</h3>
+<img alt="Water Bottle" src="images/Client2_WaterBottle.png" width="260"/>
+<p>A reusable studio water bottle for workouts and everyday hydration.</p>
+<p><strong>Price: $15</strong></p>
+<button class="add-to-cart-button" data-item-name="Water Bottle" data-item-price="15" type="button">Add to Cart</button>
+</article>
+</td>
+<td>
+<article>
+<h3>ABC Fitness Tee Shirt</h3>
+<img alt="ABC Fitness Tee Shirt" src="images/Client2_TeeShirt.png" width="260"/>
+<p>A comfortable branded tee shirt for workouts or casual wear.</p>
+<p><strong>Price: $24</strong></p>
+<button class="add-to-cart-button" data-item-name="ABC Fitness Tee Shirt" data-item-price="24" type="button">Add to Cart</button>
+</article>
+</td>
+</tr>
+</tbody>
+</table>
+</section>
+</main>
+<div aria-labelledby="cart-modal-title" aria-modal="true" class="cart-modal" hidden="" id="cart-modal" role="dialog">
+<div class="cart-modal-content">
+<button aria-label="Close shopping cart" class="cart-close-button" id="close-cart-button" type="button">×</button>
+<h2 id="cart-modal-title">Your Shopping Cart</h2>
+<div aria-live="polite" id="cart-items"></div>
+<p id="cart-total"><strong>Total: $0.00</strong></p>
+<div class="cart-modal-actions">
+<button id="clear-cart-button" type="button">Clear Cart</button>
+<button id="process-order-button" type="button">Process Order</button>
+</div>
+</div>
+</div>
+<footer>
+<section aria-labelledby="newsletter-title">
+<h2 id="newsletter-title">Subscribe to Our Newsletter</h2>
+<form action="#" method="post">
+<label for="newsletter-email">Email address:</label>
+<input id="newsletter-email" name="newsletter-email" required="" type="email"/>
+<button class="subscribe-button" type="submit">Subscribe</button>
+</form>
+</section>
+<section aria-labelledby="footer-links-title">
+<h2 id="footer-links-title">Connect With Us</h2>
+<p><a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">YouTube</a></p>
+<p><a href="index.html">Home</a> | <a href="gallery.html">Gallery</a> | <a href="about.html">About Us / Contact</a> | <a href="success-stories.html">Success Stories</a></p>
+</section>
+<p>© 2026 ABC Fitness Studio. All rights reserved.</p>
+</footer>
+<script src="script.js"></script></body>
+</html>
